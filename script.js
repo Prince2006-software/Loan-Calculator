@@ -19,7 +19,7 @@
  }
 
  function displayResult(monthlyPayment, totalIntrest){
-s
+   
     const resultDiv = document.getElementById("result");
 
     resultDiv.innerHTML = `
